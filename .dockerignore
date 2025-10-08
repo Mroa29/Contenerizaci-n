@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+.env
+.venv
+venv/
+env/
+.git
+.gitignore
+tests/
+*.ipynb
